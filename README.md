@@ -13,7 +13,6 @@ Credits
 All credit for the original application, design and core remapping functionality belongs to roblome.
 
 Original repository: https://github.com/roblome/Retroid-Control-Swap
-Compatibility modifications: Luis Sanchez.
 This project is intended to improve compatibility, not replace the original application. Please support the original developer and their work.
 
 Disclaimer
